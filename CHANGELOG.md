@@ -6,6 +6,15 @@
 
 ## [Unreleased]
 
+### Added
+
+- Studio: Add icons to the page, site settings, link, and section types ([#152](https://github.com/marcop135/nextfold/pull/152)) ([#151](https://github.com/marcop135/nextfold/issues/151)).
+
+### Changed
+
+- Content: Drop the unused `theme` field from the call to action query ([#152](https://github.com/marcop135/nextfold/pull/152)) ([#151](https://github.com/marcop135/nextfold/issues/151)).
+- Studio: Remove schema titles that repeat the type name ([#152](https://github.com/marcop135/nextfold/pull/152)) ([#151](https://github.com/marcop135/nextfold/issues/151)).
+
 ## [0.10.0] - 2026-11-26
 
 ### Added

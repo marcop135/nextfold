@@ -1,9 +1,11 @@
+import { CogIcon } from "@sanity/icons/Cog";
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { languageField } from "./language";
 
 /** One document per language (ids `siteSettings`, `siteSettings-de`), opened from the Studio desk only. */
 export const siteSettings = defineType({
   name: "siteSettings",
+  icon: CogIcon,
   title: "Site settings",
   type: "document",
   groups: [

@@ -350,7 +350,7 @@ export type AllSanitySchemaTypes =
 
 // Source: src/sanity/lib/queries.ts
 // Variable: PAGE_QUERY
-// Query: *[_type == "page" && slug.current == $slug && coalesce(language, "en") == $language][0]{    title,    "slug": slug.current,    "language": coalesce(language, "en"),    description,    seo{ title, noIndex },    sections[]{      _key,      _type,      _type == "hero" => {        eyebrow, heading, body, link{ label, href }, theme, spacing,        image{ alt, hotspot, crop, "asset": asset->{ _id, url, metadata{ lqip, dimensions{ width, height } } } }      },      _type == "featureGrid" => {        heading, theme, spacing,        items[]{ _key, title, body, link{ label, href } }      },      _type == "steps" => {        heading, theme, spacing,        items[]{ _key, title, body }      },      _type == "codeSample" => { heading, body, filename, language, code, theme, spacing },      _type == "appBlock" => { heading, body, kind, theme, spacing },      _type == "callToAction" => { heading, body, link{ label, href }, theme, spacing }    }  }
+// Query: *[_type == "page" && slug.current == $slug && coalesce(language, "en") == $language][0]{    title,    "slug": slug.current,    "language": coalesce(language, "en"),    description,    seo{ title, noIndex },    sections[]{      _key,      _type,      _type == "hero" => {        eyebrow, heading, body, link{ label, href }, theme, spacing,        image{ alt, hotspot, crop, "asset": asset->{ _id, url, metadata{ lqip, dimensions{ width, height } } } }      },      _type == "featureGrid" => {        heading, theme, spacing,        items[]{ _key, title, body, link{ label, href } }      },      _type == "steps" => {        heading, theme, spacing,        items[]{ _key, title, body }      },      _type == "codeSample" => { heading, body, filename, language, code, theme, spacing },      _type == "appBlock" => { heading, body, kind, theme, spacing },      _type == "callToAction" => { heading, body, link{ label, href }, spacing }    }  }
 export type PAGE_QUERY_RESULT = {
   title: string;
   slug: string;
@@ -379,7 +379,6 @@ export type PAGE_QUERY_RESULT = {
           label: string;
           href: string;
         };
-        theme: null;
         spacing: "space-3" | "space-4" | "space-5" | null;
       }
     | {
@@ -486,7 +485,7 @@ export type SETTINGS_QUERY_RESULT = {
 // Query TypeMap
 declare global {
   interface SanityQueries {
-    '\n  *[_type == "page" && slug.current == $slug && coalesce(language, "en") == $language][0]{\n    title,\n    "slug": slug.current,\n    "language": coalesce(language, "en"),\n    description,\n    seo{ title, noIndex },\n    sections[]{\n      _key,\n      _type,\n      _type == "hero" => {\n        eyebrow, heading, body, link{ label, href }, theme, spacing,\n        image{ alt, hotspot, crop, "asset": asset->{ _id, url, metadata{ lqip, dimensions{ width, height } } } }\n      },\n      _type == "featureGrid" => {\n        heading, theme, spacing,\n        items[]{ _key, title, body, link{ label, href } }\n      },\n      _type == "steps" => {\n        heading, theme, spacing,\n        items[]{ _key, title, body }\n      },\n      _type == "codeSample" => { heading, body, filename, language, code, theme, spacing },\n      _type == "appBlock" => { heading, body, kind, theme, spacing },\n      _type == "callToAction" => { heading, body, link{ label, href }, theme, spacing }\n    }\n  }\n': PAGE_QUERY_RESULT;
+    '\n  *[_type == "page" && slug.current == $slug && coalesce(language, "en") == $language][0]{\n    title,\n    "slug": slug.current,\n    "language": coalesce(language, "en"),\n    description,\n    seo{ title, noIndex },\n    sections[]{\n      _key,\n      _type,\n      _type == "hero" => {\n        eyebrow, heading, body, link{ label, href }, theme, spacing,\n        image{ alt, hotspot, crop, "asset": asset->{ _id, url, metadata{ lqip, dimensions{ width, height } } } }\n      },\n      _type == "featureGrid" => {\n        heading, theme, spacing,\n        items[]{ _key, title, body, link{ label, href } }\n      },\n      _type == "steps" => {\n        heading, theme, spacing,\n        items[]{ _key, title, body }\n      },\n      _type == "codeSample" => { heading, body, filename, language, code, theme, spacing },\n      _type == "appBlock" => { heading, body, kind, theme, spacing },\n      _type == "callToAction" => { heading, body, link{ label, href }, spacing }\n    }\n  }\n': PAGE_QUERY_RESULT;
     '\n  *[_type == "page" && defined(slug.current) && coalesce(language, "en") == $language]{\n    "slug": slug.current,\n    "updatedAt": _updatedAt\n  }\n': SITEMAP_QUERY_RESULT;
     '\n  *[_type == "siteSettings" && _id == $id][0]{ nav, footerNote, projectLinks, siteInfoLinks }\n': SETTINGS_QUERY_RESULT;
   }

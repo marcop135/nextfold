@@ -29,7 +29,7 @@ export const PAGE_QUERY = defineQuery(`
       },
       _type == "codeSample" => { heading, body, filename, language, code, theme, spacing },
       _type == "appBlock" => { heading, body, kind, theme, spacing },
-      _type == "callToAction" => { heading, body, link{ label, href }, theme, spacing }
+      _type == "callToAction" => { heading, body, link{ label, href }, spacing }
     }
   }
 `);
