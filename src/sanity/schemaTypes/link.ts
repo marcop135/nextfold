@@ -1,4 +1,4 @@
-import { LinkIcon } from "@sanity/icons";
+import { LinkIcon } from "@sanity/icons/Link";
 import { defineField, defineType } from "sanity";
 import { LINK_RULES, LINK_URL_LABEL, MESSAGES, checkHref } from "../../lib/rules";
 import { textRules } from "./text-rules";

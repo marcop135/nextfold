@@ -1,4 +1,9 @@
-import { BoltIcon, CodeBlockIcon, OlistIcon, PlayIcon, RocketIcon, ThLargeIcon } from "@sanity/icons";
+import { BoltIcon } from "@sanity/icons/Bolt";
+import { CodeBlockIcon } from "@sanity/icons/CodeBlock";
+import { OlistIcon } from "@sanity/icons/Olist";
+import { PlayIcon } from "@sanity/icons/Play";
+import { RocketIcon } from "@sanity/icons/Rocket";
+import { ThLargeIcon } from "@sanity/icons/ThLarge";
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { SECTION_SPACINGS, SECTION_THEMES } from "../../lib/design-tokens";
 import { APP_BLOCKS, APP_BLOCK_KINDS } from "../../lib/app-blocks";
