@@ -85,7 +85,7 @@ export async function SiteChrome({ children, locale }: { children: ReactNode; lo
               {settings.projectLinks?.map((link) => (
                 <SiteLink key={link._key} link={link} locale={locale} />
               ))}
-              <a className="footer-sibling" href={NEXTSTORY_URL} title="Next Story on GitHub: the Storyblok demo" target="_blank" rel="noopener noreferrer">
+              <a className="footer-sibling" href={NEXTSTORY_URL} title="Next Story: the Storyblok demo" target="_blank" rel="noopener noreferrer">
                 <span className="footer-arrow" aria-hidden="true">↗</span> Next Story, Storyblok demo
               </a>
             </nav>

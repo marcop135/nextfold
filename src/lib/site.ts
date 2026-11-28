@@ -9,7 +9,7 @@ export const SITE_DESCRIPTIONS: Record<Locale, string> = {
 };
 export const AUTHOR = { name: "Marco Pontili", url: "https://marcopontili.com" } as const;
 export const REPO_URL = "https://github.com/marcop135/nextfold";
-export const NEXTSTORY_URL = "https://github.com/marcop135/nextstory";
+export const NEXTSTORY_URL = "https://nextstory.marcopontili.com";
 export const OG_IMAGE = { url: "/og.png", width: 1200, height: 630, type: "image/png", alt: "Next Fold: Next.js + Sanity CMS Demo. A CMS site is more than the CMS." };
 
 /** Preview deployments stay out of search; production and local builds are indexable. */
