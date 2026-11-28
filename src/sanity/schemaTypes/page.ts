@@ -1,3 +1,4 @@
+import { DocumentIcon } from "@sanity/icons";
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { defaultLocale } from "../../lib/i18n";
 import { PAGE_RULES } from "../../lib/rules";
@@ -6,7 +7,7 @@ import { textRules } from "./text-rules";
 
 export const page = defineType({
   name: "page",
-  title: "Page",
+  icon: DocumentIcon,
   type: "document",
   fields: [
     languageField,

@@ -1,3 +1,4 @@
+import { BoltIcon, CodeBlockIcon, OlistIcon, PlayIcon, RocketIcon, ThLargeIcon } from "@sanity/icons";
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { SECTION_SPACINGS, SECTION_THEMES } from "../../lib/design-tokens";
 import { APP_BLOCKS, APP_BLOCK_KINDS } from "../../lib/app-blocks";
@@ -24,7 +25,7 @@ const spacing = defineField({
 
 export const hero = defineType({
   name: "hero",
-  title: "Hero",
+  icon: RocketIcon,
   type: "object",
   fieldsets: [STYLE],
   fields: [
@@ -62,6 +63,7 @@ export const hero = defineType({
 
 export const featureGrid = defineType({
   name: "featureGrid",
+  icon: ThLargeIcon,
   title: "Feature grid",
   type: "object",
   fieldsets: [STYLE],
@@ -97,6 +99,7 @@ export const featureGrid = defineType({
 
 export const callToAction = defineType({
   name: "callToAction",
+  icon: BoltIcon,
   title: "Call to action",
   type: "object",
   fieldsets: [STYLE],
@@ -114,7 +117,7 @@ export const callToAction = defineType({
 
 export const steps = defineType({
   name: "steps",
-  title: "Steps",
+  icon: OlistIcon,
   type: "object",
   fieldsets: [STYLE],
   fields: [
@@ -148,6 +151,7 @@ export const steps = defineType({
 
 export const codeSample = defineType({
   name: "codeSample",
+  icon: CodeBlockIcon,
   title: "Code sample",
   type: "object",
   fieldsets: [STYLE],
@@ -179,6 +183,7 @@ export const codeSample = defineType({
 
 export const appBlock = defineType({
   name: "appBlock",
+  icon: PlayIcon,
   title: "App block",
   type: "object",
   description: "An interactive widget built in code. Pick which one; the developers own how it works.",

@@ -1,10 +1,11 @@
+import { LinkIcon } from "@sanity/icons";
 import { defineField, defineType } from "sanity";
 import { LINK_RULES, LINK_URL_LABEL, MESSAGES, checkHref } from "../../lib/rules";
 import { textRules } from "./text-rules";
 
 export const link = defineType({
   name: "link",
-  title: "Link",
+  icon: LinkIcon,
   type: "object",
   fields: [
     defineField({ name: "label", type: "string", validation: (rule) => textRules(rule, LINK_RULES.label) }),

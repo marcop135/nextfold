@@ -6,6 +6,15 @@
 
 ## [Unreleased]
 
+### Added
+
+- Studio: Add icons to the page, site settings, link, and section types.
+
+### Changed
+
+- Content: Drop the unused `theme` field from the call to action query.
+- Studio: Remove schema titles that repeat the type name.
+
 ## [0.10.0] - 2026-11-26
 
 ### Added
