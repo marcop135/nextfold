@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-11-28
+
 ### Added
 
 - Studio: Add icons to the page, site settings, link, and section types ([#152](https://github.com/marcop135/nextfold/pull/152)) ([#151](https://github.com/marcop135/nextfold/issues/151)).
