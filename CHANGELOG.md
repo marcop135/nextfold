@@ -10,15 +10,15 @@
 
 ### Changed
 
-- Studio: Update Sanity to 6.28.2 and Next.js to 16.5.1.
-- Development: Prevent Next.js from adding upgrade reminders to AGENTS.md.
-- Docs: Show where Grok Build and Cursor find the shared coding skills.
-- Docs: Put the bundled demo setup and publishing rules example before the feature list.
-- CI: Update CodeQL to 4.39.5 and Scorecard to 2.6.0.
+- Studio: Update Sanity to 6.28.2 and Next.js to 16.5.1 ([#166](https://github.com/marcop135/nextfold/pull/166), [#164](https://github.com/marcop135/nextfold/issues/164)).
+- Development: Prevent Next.js from adding upgrade reminders to AGENTS.md ([#166](https://github.com/marcop135/nextfold/pull/166), [#164](https://github.com/marcop135/nextfold/issues/164)).
+- Docs: Show where Grok Build and Cursor find the shared coding skills ([#165](https://github.com/marcop135/nextfold/pull/165)).
+- Docs: Put the bundled demo setup and publishing rules example before the feature list ([#165](https://github.com/marcop135/nextfold/pull/165)).
+- CI: Update CodeQL to 4.39.5 and Scorecard to 2.6.0 ([#166](https://github.com/marcop135/nextfold/pull/166), [#164](https://github.com/marcop135/nextfold/issues/164)).
 
 ### Security
 
-- Dependencies: Patch cross-spawn, minimatch, tar and ws in the Sanity and build toolchains.
+- Dependencies: Patch cross-spawn, minimatch, tar and ws in the Sanity and build toolchains ([#166](https://github.com/marcop135/nextfold/pull/166), [#164](https://github.com/marcop135/nextfold/issues/164)).
 
 ## [0.11.0] - 2026-11-28
 
