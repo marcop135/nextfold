@@ -1,6 +1,6 @@
 # Next Fold docs
 
-Start with Sanity setup to load your own content, then read Architecture to find your way around the code.
+Run the [bundled demo](../README.md#quick-start) without a Sanity account. To publish your own content, follow [Sanity setup](sanity-setup.md).
 
 ## How-to guides
 

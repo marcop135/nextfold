@@ -6,6 +6,20 @@
 
 ## [Unreleased]
 
+## [0.11.1] - 2026-12-14
+
+### Changed
+
+- Studio: Update Sanity to 6.28.2 and Next.js to 16.5.1.
+- Development: Prevent Next.js from adding upgrade reminders to AGENTS.md.
+- Docs: Show where Grok Build and Cursor find the shared coding skills.
+- Docs: Put the bundled demo setup and publishing rules example before the feature list.
+- CI: Update CodeQL to 4.39.5 and Scorecard to 2.6.0.
+
+### Security
+
+- Dependencies: Patch cross-spawn, minimatch, tar and ws in the Sanity and build toolchains.
+
 ## [0.11.0] - 2026-11-28
 
 ### Added

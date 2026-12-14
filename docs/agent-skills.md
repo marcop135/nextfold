@@ -1,6 +1,6 @@
 # Agent skills
 
-Markdown skills for Claude Code, Cursor, and Codex ship in the repo. Each one routes an agent to a how-to, names the trap, and lists the checks CI runs.
+Open the clone in Claude Code, Codex, Grok Build, or Cursor. Each skill links to a guide, flags common mistakes, and lists the checks CI runs.
 
 ## The skills
 
@@ -29,6 +29,7 @@ What each skill follows:
 | --- | --- |
 | Claude Code | `.claude/skills/` |
 | Codex | `.agents/skills/` |
+| Grok Build | Both |
 | Cursor | Both |
 
 ## Add a skill

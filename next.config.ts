@@ -48,7 +48,7 @@ const siteOnly = [
 const nextConfig: NextConfig = {
   // next dev would otherwise write AGENTS.md and CLAUDE.md into the repo root.
   agentRules: false,
-  experimental: { globalNotFound: true },
+  experimental: { agentUpgrade: false, globalNotFound: true },
   // 'use cache' everywhere; cached entries live until a Sanity Live event or the publish webhook expires their tags.
   cacheComponents: true,
   cacheLife: { default: sanity },
