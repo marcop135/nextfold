@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+## [0.11.1] - 2026-12-14
+
 ### Changed
 
 - Studio: Update Sanity to 6.28.2 and Next.js to 16.5.1.
