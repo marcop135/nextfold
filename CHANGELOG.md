@@ -6,6 +6,11 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: Show where Grok Build and Cursor find the shared coding skills.
+- Docs: Put the bundled demo setup and publishing rules example before the feature list.
+
 ## [0.11.0] - 2026-11-28
 
 ### Added
