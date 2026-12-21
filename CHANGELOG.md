@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Dependencies: Update Next.js to 16.5.3 and patch Playwright, `@types/react` and TypeScript native ([#170](https://github.com/marcop135/nextfold/pull/170)) ([#169](https://github.com/marcop135/nextfold/issues/169)).
+
 ## [0.11.1] - 2026-12-14
 
 ### Changed
