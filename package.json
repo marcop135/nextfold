@@ -36,7 +36,7 @@
     "@types/react-dom": "^19.1.9",
     "eslint": "^10.15.0",
     "eslint-config-next": "^16.4.6",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.2",
     "typescript-native": "npm:typescript@^7.0.2"
   },
   "engines": {
