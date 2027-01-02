@@ -6,6 +6,15 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Studio: Update next-sanity to 13.6.1 ([#181](https://github.com/marcop135/nextfold/issues/181)).
+- CI: Update CodeQL to 4.39.7, setup-node to 7.2.0 and upload-artifact to 7.0.2 ([#181](https://github.com/marcop135/nextfold/issues/181)).
+
+### Security
+
+- Dependencies: Update ws, tar, minimatch and cross-spawn to clear audit advisories ([#181](https://github.com/marcop135/nextfold/issues/181)).
+
 ## [0.11.2] - 2026-12-21
 
 ### Changed

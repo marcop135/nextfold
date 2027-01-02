@@ -49,6 +49,9 @@
     },
     "@oclif/core": {
       "minimatch": "^11.0.1"
+    },
+    "@module-federation/dts-plugin": {
+      "ws": "^8.23.4"
     }
   }
 }
